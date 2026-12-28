@@ -1,3 +1,19 @@
 {
-  "quiz": []
+  "quiz": [
+    {
+      "id": "INFO506-09a94a8f-02ef-4375-996f-fea7ac9df00d",
+      "module": "INFO506",
+      "titre": "Systèmes d'exploitation",
+      "version": 3,
+      "questions": 156,
+      "notions": 54,
+      "taille": 534457,
+      "fichier": "INFO506-ac9df00d-v3.cquizz"
+    }
+  ],
+  "serrure": {
+    "sel": "0sBLEsguQCJrbYbp8NwGMA==",
+    "tours": 600000,
+    "temoin": "N1MziCcJEitKg2+zurEZFftfR7Y/8jbxMdJvEjtgGRiw+A=="
+  }
 }

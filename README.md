@@ -1,5 +1,3 @@
 # Catalogue de C'quizz
 
-Les quiz et les Bibles de l'Oubli que l'application C'quizz peut télécharger. `catalogue.json` en donne la liste.
-
-Ce dépôt est **public** : aucun document d'enseignant, aucun énoncé recopié, aucun nom de personne.
+Les quiz que l'application C'quizz peut télécharger. `catalogue.json` en donne la liste ; les fichiers `.cquizz` sont verrouillés et ne s'ouvrent que dans l'application, avec le mot de passe.
